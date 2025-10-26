@@ -1,0 +1,51 @@
+.so {
+  text-decoration: none;
+  border-radius: 999px;
+  text-align: center;
+  display: inline-block;
+  background-color: pink;
+  padding: 5px;
+  border: 1px solid black;
+  margin: 5px;
+  color: black;
+}
+a:hover {
+  background-color: blue;
+  color: blueviolet;
+}
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.fa-brands,
+.fa-solid {
+  margin-right: 5px;
+  margin: 5px;
+  color: #00f;
+}
+.fa-house {
+  color: #615f5c;
+}
+.fa-youtube {
+  color: #f00;
+}
+a {
+  text-decoration: none;
+  color: #000;
+}
+a:hover {
+  background-color: #615f5c;
+  color: #fff;
+  opacity: 50%;
+}
+.fa-house:hover {
+  color: #00f;
+}
+.dau {
+  background-color: #000;
+  height: 50px;
+  color: #fff;
+}
